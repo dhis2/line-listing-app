@@ -1,3 +1,10 @@
+## [102.4.3](https://github.com/dhis2/line-listing-app/compare/v102.4.2...v102.4.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* send the skipTranslation param when saving a line list ([#748](https://github.com/dhis2/line-listing-app/issues/748)) ([b53ed15](https://github.com/dhis2/line-listing-app/commit/b53ed152eba1b489f68765a26100160f8deb8c80))
+
 ## [102.4.2](https://github.com/dhis2/line-listing-app/compare/v102.4.1...v102.4.2) (2026-12-01)
 
 
