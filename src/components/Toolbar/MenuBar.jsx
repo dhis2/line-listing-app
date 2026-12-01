@@ -42,7 +42,7 @@ const visualizationSaveAsMutation = {
     resource: 'eventVisualizations',
     data: ({ visualization }) => visualization,
     params: {
-        skipTranslations: true,
+        skipTranslation: true,
         skipSharing: true,
     },
 }
@@ -53,7 +53,7 @@ const visualizationSaveMutation = {
     id: ({ visualization }) => visualization.id,
     data: ({ visualization }) => visualization,
     params: {
-        skipTranslations: true,
+        skipTranslation: true,
         skipSharing: true,
     },
 }
