@@ -1,3 +1,10 @@
+## [102.4.2](https://github.com/dhis2/line-listing-app/compare/v102.4.1...v102.4.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* upgrade analytics to get the org unit apostrophe fix (DHIS2-17302) ([#749](https://github.com/dhis2/line-listing-app/issues/749)) ([5381c32](https://github.com/dhis2/line-listing-app/commit/5381c32d30dfa85dba9720874efcb4a08d95f73a))
+
 ## [102.4.1](https://github.com/dhis2/line-listing-app/compare/v102.4.0...v102.4.1) (2026-09-16)
 
 
