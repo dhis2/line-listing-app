@@ -29,7 +29,7 @@
         "@testing-library/jest-dom": "^6.6.3",
         "@testing-library/react": "^16.2.0",
         "@typescript-eslint/tsconfig-utils": "^8.35.0",
-        "cypress": "^13.10.0",
+        "cypress": "^15.21.2",
         "cypress-tags": "^1.2.2",
         "eslint-plugin-cypress": "^2.12.1",
         "identity-obj-proxy": "^3.0.0",
