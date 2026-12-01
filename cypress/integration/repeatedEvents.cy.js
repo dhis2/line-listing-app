@@ -342,38 +342,28 @@ describe('repeated events', () => {
         getRepeatedEventsTab().should('not.have.class', 'disabled')
     })
     it('undefined values display properly for a repeated event', () => {
-        const TEST_CELL = {
-            row: 6,
-            column: 3,
-        }
+        const TEST_COLUMN = 3
         goToAO('WrIV7ZoYECj')
 
         cy.getBySel('titlebar', EXTENDED_TIMEOUT)
             .should('be.visible')
             .and('contain', 'E2E: Enrollment - Hemoglobin (repeated)')
 
-        getTableRows()
-            .eq(TEST_CELL.row)
-            .find('td')
-            .eq(TEST_CELL.column)
-            .invoke('text')
-            .invoke('trim')
-            .should('equal', '')
+        // the row order differs between instances, so look for a cell
+        // without an event in the column instead of using a fixed row
+        const getNoEventCell = () =>
+            getTableRows()
+                .find(`td:nth-child(${TEST_COLUMN + 1})`)
+                .filter((_, el) =>
+                    /repeating-linear-gradient/.test(
+                        Cypress.$(el).css('background-image')
+                    )
+                )
+                .first()
 
-        getTableRows()
-            .eq(TEST_CELL.row)
-            .find('td')
-            .eq(TEST_CELL.column)
-            .invoke('css', 'background-image')
-            .then((bgImage) => {
-                expect(bgImage).to.match(/repeating-linear-gradient/)
-            })
+        getNoEventCell().invoke('text').invoke('trim').should('equal', '')
 
-        getTableRows()
-            .eq(TEST_CELL.row)
-            .find('td')
-            .eq(TEST_CELL.column)
-            .trigger('mouseover')
+        getNoEventCell().trigger('mouseover')
 
         cy.getBySelLike('tooltip-content').contains('No event')
     })
